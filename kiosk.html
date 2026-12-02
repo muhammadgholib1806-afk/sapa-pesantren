@@ -2,7 +2,6 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
-<link rel="manifest" href="manifest-kiosk.json">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Kios Absen Wajah · SAPA Pesantren</title>
 <meta name="theme-color" content="#0f766e">
@@ -13,7 +12,7 @@
 <script>
 /* ====== ISI DI SINI: URL Apps Script berakhiran /exec ====== */
 window.SAPA_CONFIG = {
-  API_URL: '',   // <-- tempel URL /exec di antara tanda kutip
+  API_URL: 'https://script.google.com/macros/s/AKfycbzoqEcsjeipZ5j8amq-Iwyhv4MJ3vpuXLFHDTY6lQHNx-o5yuPMwNS6h25jB1GfhPnI/exec',   // <-- tempel URL /exec di antara tanda kutip
   FACE_LIB_URL: 'https://cdn.jsdelivr.net/npm/@vladmandic/face-api@1.7.13/dist/face-api.js',
   FACE_MODEL_URL: 'https://cdn.jsdelivr.net/npm/@vladmandic/face-api@1.7.13/model/'
 };
@@ -612,6 +611,5 @@ document.addEventListener('visibilitychange', () => { if (document.hidden && K.v
   render();
 })();
 </script>
-<div style="position:fixed;left:6px;bottom:2px;font-size:10px;opacity:.45;z-index:1;pointer-events:none">kios v4</div><script>if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) navigator.serviceWorker.register('sw.js').catch(function(){});</script>
-</body>
+<div style="position:fixed;left:6px;bottom:2px;font-size:10px;opacity:.45;z-index:1;pointer-events:none">kios v4</div></body>
 </html>
